@@ -2,4 +2,4 @@
 
 ## Team Members
 - Name: Joseph
-- Email: jobby0@csu.fullerton.edu
+- Email: Jbobby0@csu.fullerton.edu
